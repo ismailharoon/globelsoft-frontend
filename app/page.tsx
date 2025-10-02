@@ -589,7 +589,7 @@ export default function HomePage() {
               },
               {
                 id: 2,
-                title: "Booify Retail Inventory & Profit Optimization System",
+                title: "Booikfy Retail Inventory & Profit Optimization System",
                 description: "Booify Retail Inventory & Profit Optimization System is a powerful, all-in-one platform for modern retail.",
                 image: "/Bookify.jpeg",
                 tags: ["MVC .net Core", "C#", "MySQL"],
