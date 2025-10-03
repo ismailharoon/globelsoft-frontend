@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://globelsoft.com
+
+# Sitemaps
+Sitemap: https://globelsoft.com/sitemap.xml
